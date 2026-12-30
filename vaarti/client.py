@@ -13,7 +13,7 @@ from websockets.asyncio.client import connect
 
 from vaarti.streams import ListenStream, SpeakStream, query
 
-DEFAULT_BASE_URL = "https://api.techladder.ai/v1"
+DEFAULT_BASE_URL = "https://api.vaartilabs.ai/v1"
 
 
 def _settings(api_key: str | None, base_url: str | None) -> tuple[str, str]:

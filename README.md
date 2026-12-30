@@ -1,7 +1,7 @@
 # vaarti
 
 Python client for the TechLadder `vaarti-*` speech and language models.
-Full API reference: https://docs.techladder.ai/model-api/overview
+Full API reference: https://docs.vaartilabs.ai/model-api/overview
 
 ## Install
 
