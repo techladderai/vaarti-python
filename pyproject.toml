@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.urls]
-Documentation = "https://docs.techladder.ai/model-api/overview"
+Documentation = "https://docs.vaartilabs.ai/model-api/overview"
 Source = "https://github.com/techladderai/vaarti-python"
 
 [dependency-groups]
